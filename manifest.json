@@ -1,0 +1,8 @@
+{
+    "background_color": "#000000",
+    "display": "standalone",
+    "name": "条码扫描器",
+    "short_name": "条码扫描器",
+    "start_url": "./",
+    "theme_color": "#000000"
+}
